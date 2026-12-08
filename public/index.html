@@ -10,10 +10,10 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="app-shell">
-    <header class="top-bar">
+  <header class="site-header">
+    <div class="header-inner">
       <div class="brand">
-        <span class="brand-title">Minevra Translate</span>
+        <a href="/" class="brand-title">Minevra Translate</a>
       </div>
 
       <div class="top-actions">
@@ -111,8 +111,10 @@
           </div>
         </div>
       </div>
-    </header>
+    </div>
+  </header>
 
+  <div class="app-shell">
     <main class="main-content">
       <!-- DICTIONARY MODE -->
       <section id="dictionarySection" class="panel active">
@@ -170,6 +172,35 @@
       </section>
     </main>
   </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-about">
+        <div class="footer-brand">Minevra Translate</div>
+        <p class="footer-desc">
+          A fast, ad-free English dictionary and EN &harr; TR translation workspace with word forms, inflections, phrasal verbs, and common prepositions.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <span class="footer-col-title">Project</span>
+          <a href="https://coderming.com" target="_blank" rel="noopener noreferrer">CoderMing Studio</a>
+          <a href="https://github.com/CoderMing-Studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Data Sources</span>
+          <a href="https://en.wiktionary.org" target="_blank" rel="noopener noreferrer">Wiktionary</a>
+          <a href="https://dictionaryapi.dev" target="_blank" rel="noopener noreferrer">Free Dictionary API</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CoderMing Studio</span>
+      <span>Built for distraction-free language study</span>
+    </div>
+  </footer>
 
   <script src="app.js"></script>
 </body>
