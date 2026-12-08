@@ -1,0 +1,736 @@
+{
+  "absent": [
+    "from"
+  ],
+  "accuse": [
+    "of"
+  ],
+  "accustomed": [
+    "to"
+  ],
+  "addicted": [
+    "to"
+  ],
+  "adjust": [
+    "to"
+  ],
+  "admire": [
+    "for"
+  ],
+  "afraid": [
+    "of"
+  ],
+  "agree": [
+    "with",
+    "on",
+    "to"
+  ],
+  "aim": [
+    "at",
+    "for"
+  ],
+  "allergic": [
+    "to"
+  ],
+  "amazed": [
+    "at",
+    "by"
+  ],
+  "angry": [
+    "with",
+    "about",
+    "at"
+  ],
+  "annoyed": [
+    "with",
+    "about",
+    "by"
+  ],
+  "anxious": [
+    "about",
+    "for"
+  ],
+  "apologize": [
+    "to",
+    "for"
+  ],
+  "appeal": [
+    "to",
+    "for"
+  ],
+  "apply": [
+    "for",
+    "to"
+  ],
+  "approve": [
+    "of"
+  ],
+  "argue": [
+    "with",
+    "about",
+    "for"
+  ],
+  "arrive": [
+    "at",
+    "in"
+  ],
+  "ashamed": [
+    "of"
+  ],
+  "ask": [
+    "for",
+    "about"
+  ],
+  "associate": [
+    "with"
+  ],
+  "astonished": [
+    "at",
+    "by"
+  ],
+  "attached": [
+    "to"
+  ],
+  "attend": [
+    "to"
+  ],
+  "aware": [
+    "of"
+  ],
+  "bad": [
+    "at",
+    "for"
+  ],
+  "base": [
+    "on"
+  ],
+  "believe": [
+    "in"
+  ],
+  "belong": [
+    "to"
+  ],
+  "benefit": [
+    "from"
+  ],
+  "blame": [
+    "for",
+    "on"
+  ],
+  "boast": [
+    "about",
+    "of"
+  ],
+  "bored": [
+    "with",
+    "of"
+  ],
+  "borrow": [
+    "from"
+  ],
+  "capable": [
+    "of"
+  ],
+  "care": [
+    "about",
+    "for"
+  ],
+  "careful": [
+    "about",
+    "with",
+    "of"
+  ],
+  "certain": [
+    "about",
+    "of"
+  ],
+  "clever": [
+    "at"
+  ],
+  "close": [
+    "to"
+  ],
+  "collaborate": [
+    "with",
+    "on"
+  ],
+  "combine": [
+    "with"
+  ],
+  "comment": [
+    "on"
+  ],
+  "commit": [
+    "to"
+  ],
+  "communicate": [
+    "with"
+  ],
+  "compare": [
+    "to",
+    "with"
+  ],
+  "compete": [
+    "with",
+    "for",
+    "against"
+  ],
+  "complain": [
+    "about",
+    "to"
+  ],
+  "concentrate": [
+    "on"
+  ],
+  "concerned": [
+    "about",
+    "with"
+  ],
+  "confident": [
+    "about",
+    "of",
+    "in"
+  ],
+  "confused": [
+    "about",
+    "by"
+  ],
+  "congratulate": [
+    "on"
+  ],
+  "connect": [
+    "to",
+    "with"
+  ],
+  "conscious": [
+    "of"
+  ],
+  "consist": [
+    "of"
+  ],
+  "contribute": [
+    "to"
+  ],
+  "convince": [
+    "of"
+  ],
+  "cope": [
+    "with"
+  ],
+  "count": [
+    "on"
+  ],
+  "covered": [
+    "with",
+    "in"
+  ],
+  "crazy": [
+    "about"
+  ],
+  "crowded": [
+    "with"
+  ],
+  "cruel": [
+    "to"
+  ],
+  "curious": [
+    "about"
+  ],
+  "deal": [
+    "with"
+  ],
+  "decide": [
+    "on",
+    "between"
+  ],
+  "dedicate": [
+    "to"
+  ],
+  "depend": [
+    "on"
+  ],
+  "deprive": [
+    "of"
+  ],
+  "derive": [
+    "from"
+  ],
+  "devoted": [
+    "to"
+  ],
+  "differ": [
+    "from"
+  ],
+  "different": [
+    "from",
+    "to"
+  ],
+  "disappointed": [
+    "with",
+    "in",
+    "about"
+  ],
+  "disapprove": [
+    "of"
+  ],
+  "discuss": [
+    "with"
+  ],
+  "distinguish": [
+    "between",
+    "from"
+  ],
+  "divide": [
+    "into",
+    "between"
+  ],
+  "dream": [
+    "about",
+    "of"
+  ],
+  "dressed": [
+    "in"
+  ],
+  "eager": [
+    "for"
+  ],
+  "eligible": [
+    "for"
+  ],
+  "engaged": [
+    "in",
+    "to"
+  ],
+  "enthusiastic": [
+    "about"
+  ],
+  "envious": [
+    "of"
+  ],
+  "equal": [
+    "to"
+  ],
+  "equipped": [
+    "with"
+  ],
+  "escape": [
+    "from"
+  ],
+  "essential": [
+    "to",
+    "for"
+  ],
+  "excited": [
+    "about"
+  ],
+  "excuse": [
+    "for"
+  ],
+  "experienced": [
+    "in"
+  ],
+  "exposed": [
+    "to"
+  ],
+  "faithful": [
+    "to"
+  ],
+  "familiar": [
+    "with",
+    "to"
+  ],
+  "famous": [
+    "for"
+  ],
+  "fed up": [
+    "with"
+  ],
+  "focus": [
+    "on"
+  ],
+  "fond": [
+    "of"
+  ],
+  "forgive": [
+    "for"
+  ],
+  "friendly": [
+    "with",
+    "to"
+  ],
+  "frightened": [
+    "of",
+    "by"
+  ],
+  "full": [
+    "of"
+  ],
+  "furious": [
+    "about",
+    "with"
+  ],
+  "generous": [
+    "with",
+    "to"
+  ],
+  "gentle": [
+    "with"
+  ],
+  "glad": [
+    "about"
+  ],
+  "good": [
+    "at",
+    "for",
+    "with"
+  ],
+  "grateful": [
+    "to",
+    "for"
+  ],
+  "guilty": [
+    "of"
+  ],
+  "happy": [
+    "about",
+    "with"
+  ],
+  "harmful": [
+    "to"
+  ],
+  "hear": [
+    "about",
+    "from",
+    "of"
+  ],
+  "hope": [
+    "for"
+  ],
+  "hopeless": [
+    "at"
+  ],
+  "identical": [
+    "to"
+  ],
+  "impressed": [
+    "by",
+    "with"
+  ],
+  "incapable": [
+    "of"
+  ],
+  "independent": [
+    "of"
+  ],
+  "indifferent": [
+    "to"
+  ],
+  "inferior": [
+    "to"
+  ],
+  "inform": [
+    "of",
+    "about"
+  ],
+  "insist": [
+    "on"
+  ],
+  "inspired": [
+    "by"
+  ],
+  "interested": [
+    "in"
+  ],
+  "interfere": [
+    "with",
+    "in"
+  ],
+  "invest": [
+    "in"
+  ],
+  "involved": [
+    "in"
+  ],
+  "jealous": [
+    "of"
+  ],
+  "keen": [
+    "on"
+  ],
+  "kind": [
+    "to"
+  ],
+  "known": [
+    "for",
+    "as",
+    "to"
+  ],
+  "lack": [
+    "of"
+  ],
+  "laugh": [
+    "at"
+  ],
+  "lead": [
+    "to"
+  ],
+  "listen": [
+    "to"
+  ],
+  "loyal": [
+    "to"
+  ],
+  "mad": [
+    "about",
+    "at"
+  ],
+  "married": [
+    "to"
+  ],
+  "mean": [
+    "to"
+  ],
+  "nervous": [
+    "about"
+  ],
+  "object": [
+    "to"
+  ],
+  "obsessed": [
+    "with"
+  ],
+  "opposed": [
+    "to"
+  ],
+  "participate": [
+    "in"
+  ],
+  "patient": [
+    "with"
+  ],
+  "pay": [
+    "for"
+  ],
+  "pleased": [
+    "with",
+    "about"
+  ],
+  "polite": [
+    "to"
+  ],
+  "popular": [
+    "with"
+  ],
+  "prepare": [
+    "for"
+  ],
+  "prevent": [
+    "from"
+  ],
+  "proud": [
+    "of"
+  ],
+  "provide": [
+    "with",
+    "for"
+  ],
+  "punish": [
+    "for"
+  ],
+  "qualified": [
+    "for"
+  ],
+  "react": [
+    "to"
+  ],
+  "ready": [
+    "for"
+  ],
+  "reason": [
+    "for"
+  ],
+  "recover": [
+    "from"
+  ],
+  "refer": [
+    "to"
+  ],
+  "related": [
+    "to"
+  ],
+  "rely": [
+    "on"
+  ],
+  "remind": [
+    "of",
+    "about"
+  ],
+  "reply": [
+    "to"
+  ],
+  "resort": [
+    "to"
+  ],
+  "respond": [
+    "to"
+  ],
+  "responsible": [
+    "for"
+  ],
+  "result": [
+    "in",
+    "from"
+  ],
+  "rich": [
+    "in"
+  ],
+  "rude": [
+    "to"
+  ],
+  "safe": [
+    "from"
+  ],
+  "satisfied": [
+    "with"
+  ],
+  "scared": [
+    "of"
+  ],
+  "search": [
+    "for"
+  ],
+  "sensitive": [
+    "to"
+  ],
+  "separate": [
+    "from"
+  ],
+  "serious": [
+    "about"
+  ],
+  "shocked": [
+    "at",
+    "by"
+  ],
+  "short": [
+    "of"
+  ],
+  "shy": [
+    "of"
+  ],
+  "sick": [
+    "of"
+  ],
+  "similar": [
+    "to"
+  ],
+  "skilled": [
+    "at",
+    "in"
+  ],
+  "smile": [
+    "at"
+  ],
+  "sorry": [
+    "about",
+    "for"
+  ],
+  "specialize": [
+    "in"
+  ],
+  "spend": [
+    "on"
+  ],
+  "stare": [
+    "at"
+  ],
+  "strict": [
+    "with"
+  ],
+  "succeed": [
+    "in"
+  ],
+  "suffer": [
+    "from"
+  ],
+  "suitable": [
+    "for"
+  ],
+  "superior": [
+    "to"
+  ],
+  "sure": [
+    "about",
+    "of"
+  ],
+  "surprised": [
+    "at",
+    "by"
+  ],
+  "suspicious": [
+    "of"
+  ],
+  "sympathetic": [
+    "to",
+    "towards"
+  ],
+  "talk": [
+    "to",
+    "about"
+  ],
+  "terrible": [
+    "at"
+  ],
+  "terrified": [
+    "of"
+  ],
+  "thank": [
+    "for"
+  ],
+  "thankful": [
+    "for",
+    "to"
+  ],
+  "think": [
+    "about",
+    "of"
+  ],
+  "tired": [
+    "of"
+  ],
+  "translate": [
+    "into",
+    "from"
+  ],
+  "trust": [
+    "in"
+  ],
+  "typical": [
+    "of"
+  ],
+  "unaware": [
+    "of"
+  ],
+  "upset": [
+    "about",
+    "with"
+  ],
+  "used": [
+    "to"
+  ],
+  "wait": [
+    "for"
+  ],
+  "warn": [
+    "about",
+    "of",
+    "against"
+  ],
+  "weak": [
+    "in",
+    "at"
+  ],
+  "worried": [
+    "about"
+  ]
+}

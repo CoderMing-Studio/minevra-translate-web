@@ -1,0 +1,982 @@
+{
+  "abide": [
+    "abide",
+    "abode",
+    "abode"
+  ],
+  "arise": [
+    "arise",
+    "arose",
+    "arisen"
+  ],
+  "awake": [
+    "awake",
+    "awoke",
+    "awoken"
+  ],
+  "be": [
+    "be",
+    "was / were",
+    "been"
+  ],
+  "bear": [
+    "bear",
+    "bore",
+    "borne"
+  ],
+  "beat": [
+    "beat",
+    "beat",
+    "beaten"
+  ],
+  "become": [
+    "become",
+    "became",
+    "become"
+  ],
+  "befall": [
+    "befall",
+    "befell",
+    "befallen"
+  ],
+  "begin": [
+    "begin",
+    "began",
+    "begun"
+  ],
+  "behold": [
+    "behold",
+    "beheld",
+    "beheld"
+  ],
+  "bend": [
+    "bend",
+    "bent",
+    "bent"
+  ],
+  "bet": [
+    "bet",
+    "bet",
+    "bet"
+  ],
+  "bid": [
+    "bid",
+    "bid",
+    "bid"
+  ],
+  "bind": [
+    "bind",
+    "bound",
+    "bound"
+  ],
+  "bite": [
+    "bite",
+    "bit",
+    "bitten"
+  ],
+  "bleed": [
+    "bleed",
+    "bled",
+    "bled"
+  ],
+  "blow": [
+    "blow",
+    "blew",
+    "blown"
+  ],
+  "break": [
+    "break",
+    "broke",
+    "broken"
+  ],
+  "breed": [
+    "breed",
+    "bred",
+    "bred"
+  ],
+  "bring": [
+    "bring",
+    "brought",
+    "brought"
+  ],
+  "broadcast": [
+    "broadcast",
+    "broadcast",
+    "broadcast"
+  ],
+  "build": [
+    "build",
+    "built",
+    "built"
+  ],
+  "burn": [
+    "burn",
+    "burnt / burned",
+    "burnt / burned"
+  ],
+  "burst": [
+    "burst",
+    "burst",
+    "burst"
+  ],
+  "buy": [
+    "buy",
+    "bought",
+    "bought"
+  ],
+  "cast": [
+    "cast",
+    "cast",
+    "cast"
+  ],
+  "catch": [
+    "catch",
+    "caught",
+    "caught"
+  ],
+  "choose": [
+    "choose",
+    "chose",
+    "chosen"
+  ],
+  "cling": [
+    "cling",
+    "clung",
+    "clung"
+  ],
+  "come": [
+    "come",
+    "came",
+    "come"
+  ],
+  "cost": [
+    "cost",
+    "cost",
+    "cost"
+  ],
+  "creep": [
+    "creep",
+    "crept",
+    "crept"
+  ],
+  "cut": [
+    "cut",
+    "cut",
+    "cut"
+  ],
+  "deal": [
+    "deal",
+    "dealt",
+    "dealt"
+  ],
+  "dig": [
+    "dig",
+    "dug",
+    "dug"
+  ],
+  "dive": [
+    "dive",
+    "dove / dived",
+    "dived"
+  ],
+  "do": [
+    "do",
+    "did",
+    "done"
+  ],
+  "draw": [
+    "draw",
+    "drew",
+    "drawn"
+  ],
+  "dream": [
+    "dream",
+    "dreamt / dreamed",
+    "dreamt / dreamed"
+  ],
+  "drink": [
+    "drink",
+    "drank",
+    "drunk"
+  ],
+  "drive": [
+    "drive",
+    "drove",
+    "driven"
+  ],
+  "dwell": [
+    "dwell",
+    "dwelt",
+    "dwelt"
+  ],
+  "eat": [
+    "eat",
+    "ate",
+    "eaten"
+  ],
+  "fall": [
+    "fall",
+    "fell",
+    "fallen"
+  ],
+  "feed": [
+    "feed",
+    "fed",
+    "fed"
+  ],
+  "feel": [
+    "feel",
+    "felt",
+    "felt"
+  ],
+  "fight": [
+    "fight",
+    "fought",
+    "fought"
+  ],
+  "find": [
+    "find",
+    "found",
+    "found"
+  ],
+  "flee": [
+    "flee",
+    "fled",
+    "fled"
+  ],
+  "fling": [
+    "fling",
+    "flung",
+    "flung"
+  ],
+  "fly": [
+    "fly",
+    "flew",
+    "flown"
+  ],
+  "forbid": [
+    "forbid",
+    "forbade",
+    "forbidden"
+  ],
+  "forecast": [
+    "forecast",
+    "forecast",
+    "forecast"
+  ],
+  "foresee": [
+    "foresee",
+    "foresaw",
+    "foreseen"
+  ],
+  "forget": [
+    "forget",
+    "forgot",
+    "forgotten"
+  ],
+  "forgive": [
+    "forgive",
+    "forgave",
+    "forgiven"
+  ],
+  "forsake": [
+    "forsake",
+    "forsook",
+    "forsaken"
+  ],
+  "freeze": [
+    "freeze",
+    "froze",
+    "frozen"
+  ],
+  "get": [
+    "get",
+    "got",
+    "gotten / got"
+  ],
+  "give": [
+    "give",
+    "gave",
+    "given"
+  ],
+  "go": [
+    "go",
+    "went",
+    "gone"
+  ],
+  "grind": [
+    "grind",
+    "ground",
+    "ground"
+  ],
+  "grow": [
+    "grow",
+    "grew",
+    "grown"
+  ],
+  "hang": [
+    "hang",
+    "hung",
+    "hung"
+  ],
+  "have": [
+    "have",
+    "had",
+    "had"
+  ],
+  "hear": [
+    "hear",
+    "heard",
+    "heard"
+  ],
+  "hide": [
+    "hide",
+    "hid",
+    "hidden"
+  ],
+  "hit": [
+    "hit",
+    "hit",
+    "hit"
+  ],
+  "hold": [
+    "hold",
+    "held",
+    "held"
+  ],
+  "hurt": [
+    "hurt",
+    "hurt",
+    "hurt"
+  ],
+  "keep": [
+    "keep",
+    "kept",
+    "kept"
+  ],
+  "kneel": [
+    "kneel",
+    "knelt",
+    "knelt"
+  ],
+  "knit": [
+    "knit",
+    "knit",
+    "knit"
+  ],
+  "know": [
+    "know",
+    "knew",
+    "known"
+  ],
+  "lay": [
+    "lay",
+    "laid",
+    "laid"
+  ],
+  "lead": [
+    "lead",
+    "led",
+    "led"
+  ],
+  "lean": [
+    "lean",
+    "leant / leaned",
+    "leant / leaned"
+  ],
+  "leap": [
+    "leap",
+    "leapt / leaped",
+    "leapt / leaped"
+  ],
+  "learn": [
+    "learn",
+    "learnt / learned",
+    "learnt / learned"
+  ],
+  "leave": [
+    "leave",
+    "left",
+    "left"
+  ],
+  "lend": [
+    "lend",
+    "lent",
+    "lent"
+  ],
+  "let": [
+    "let",
+    "let",
+    "let"
+  ],
+  "lie": [
+    "lie",
+    "lay",
+    "lain"
+  ],
+  "light": [
+    "light",
+    "lit",
+    "lit"
+  ],
+  "lose": [
+    "lose",
+    "lost",
+    "lost"
+  ],
+  "make": [
+    "make",
+    "made",
+    "made"
+  ],
+  "mean": [
+    "mean",
+    "meant",
+    "meant"
+  ],
+  "meet": [
+    "meet",
+    "met",
+    "met"
+  ],
+  "mislead": [
+    "mislead",
+    "misled",
+    "misled"
+  ],
+  "mistake": [
+    "mistake",
+    "mistook",
+    "mistaken"
+  ],
+  "misunderstand": [
+    "misunderstand",
+    "misunderstood",
+    "misunderstood"
+  ],
+  "mow": [
+    "mow",
+    "mowed",
+    "mown"
+  ],
+  "outdo": [
+    "outdo",
+    "outdid",
+    "outdone"
+  ],
+  "outgrow": [
+    "outgrow",
+    "outgrew",
+    "outgrown"
+  ],
+  "overcome": [
+    "overcome",
+    "overcame",
+    "overcome"
+  ],
+  "overdo": [
+    "overdo",
+    "overdid",
+    "overdone"
+  ],
+  "overhear": [
+    "overhear",
+    "overheard",
+    "overheard"
+  ],
+  "override": [
+    "override",
+    "overrode",
+    "overridden"
+  ],
+  "oversee": [
+    "oversee",
+    "oversaw",
+    "overseen"
+  ],
+  "overtake": [
+    "overtake",
+    "overtook",
+    "overtaken"
+  ],
+  "overthrow": [
+    "overthrow",
+    "overthrew",
+    "overthrown"
+  ],
+  "pay": [
+    "pay",
+    "paid",
+    "paid"
+  ],
+  "plead": [
+    "plead",
+    "pled",
+    "pled"
+  ],
+  "prove": [
+    "prove",
+    "proved",
+    "proven"
+  ],
+  "put": [
+    "put",
+    "put",
+    "put"
+  ],
+  "quit": [
+    "quit",
+    "quit",
+    "quit"
+  ],
+  "read": [
+    "read",
+    "read",
+    "read"
+  ],
+  "rebuild": [
+    "rebuild",
+    "rebuilt",
+    "rebuilt"
+  ],
+  "repay": [
+    "repay",
+    "repaid",
+    "repaid"
+  ],
+  "rewrite": [
+    "rewrite",
+    "rewrote",
+    "rewritten"
+  ],
+  "rid": [
+    "rid",
+    "rid",
+    "rid"
+  ],
+  "ride": [
+    "ride",
+    "rode",
+    "ridden"
+  ],
+  "ring": [
+    "ring",
+    "rang",
+    "rung"
+  ],
+  "rise": [
+    "rise",
+    "rose",
+    "risen"
+  ],
+  "run": [
+    "run",
+    "ran",
+    "run"
+  ],
+  "saw": [
+    "saw",
+    "sawed",
+    "sawn"
+  ],
+  "say": [
+    "say",
+    "said",
+    "said"
+  ],
+  "see": [
+    "see",
+    "saw",
+    "seen"
+  ],
+  "seek": [
+    "seek",
+    "sought",
+    "sought"
+  ],
+  "sell": [
+    "sell",
+    "sold",
+    "sold"
+  ],
+  "send": [
+    "send",
+    "sent",
+    "sent"
+  ],
+  "set": [
+    "set",
+    "set",
+    "set"
+  ],
+  "sew": [
+    "sew",
+    "sewed",
+    "sewn"
+  ],
+  "shake": [
+    "shake",
+    "shook",
+    "shaken"
+  ],
+  "shear": [
+    "shear",
+    "sheared",
+    "shorn"
+  ],
+  "shed": [
+    "shed",
+    "shed",
+    "shed"
+  ],
+  "shine": [
+    "shine",
+    "shone",
+    "shone"
+  ],
+  "shoot": [
+    "shoot",
+    "shot",
+    "shot"
+  ],
+  "show": [
+    "show",
+    "showed",
+    "shown"
+  ],
+  "shrink": [
+    "shrink",
+    "shrank",
+    "shrunk"
+  ],
+  "shut": [
+    "shut",
+    "shut",
+    "shut"
+  ],
+  "sing": [
+    "sing",
+    "sang",
+    "sung"
+  ],
+  "sink": [
+    "sink",
+    "sank",
+    "sunk"
+  ],
+  "sit": [
+    "sit",
+    "sat",
+    "sat"
+  ],
+  "slay": [
+    "slay",
+    "slew",
+    "slain"
+  ],
+  "sleep": [
+    "sleep",
+    "slept",
+    "slept"
+  ],
+  "slide": [
+    "slide",
+    "slid",
+    "slid"
+  ],
+  "sling": [
+    "sling",
+    "slung",
+    "slung"
+  ],
+  "slink": [
+    "slink",
+    "slunk",
+    "slunk"
+  ],
+  "slit": [
+    "slit",
+    "slit",
+    "slit"
+  ],
+  "smell": [
+    "smell",
+    "smelt / smelled",
+    "smelt / smelled"
+  ],
+  "sow": [
+    "sow",
+    "sowed",
+    "sown"
+  ],
+  "speak": [
+    "speak",
+    "spoke",
+    "spoken"
+  ],
+  "speed": [
+    "speed",
+    "sped",
+    "sped"
+  ],
+  "spell": [
+    "spell",
+    "spelt / spelled",
+    "spelt / spelled"
+  ],
+  "spend": [
+    "spend",
+    "spent",
+    "spent"
+  ],
+  "spill": [
+    "spill",
+    "spilt / spilled",
+    "spilt / spilled"
+  ],
+  "spin": [
+    "spin",
+    "spun",
+    "spun"
+  ],
+  "spit": [
+    "spit",
+    "spat",
+    "spat"
+  ],
+  "split": [
+    "split",
+    "split",
+    "split"
+  ],
+  "spoil": [
+    "spoil",
+    "spoilt / spoiled",
+    "spoilt / spoiled"
+  ],
+  "spread": [
+    "spread",
+    "spread",
+    "spread"
+  ],
+  "spring": [
+    "spring",
+    "sprang",
+    "sprung"
+  ],
+  "stand": [
+    "stand",
+    "stood",
+    "stood"
+  ],
+  "steal": [
+    "steal",
+    "stole",
+    "stolen"
+  ],
+  "stick": [
+    "stick",
+    "stuck",
+    "stuck"
+  ],
+  "sting": [
+    "sting",
+    "stung",
+    "stung"
+  ],
+  "stink": [
+    "stink",
+    "stank",
+    "stunk"
+  ],
+  "stride": [
+    "stride",
+    "strode",
+    "stridden"
+  ],
+  "strike": [
+    "strike",
+    "struck",
+    "struck"
+  ],
+  "string": [
+    "string",
+    "strung",
+    "strung"
+  ],
+  "strive": [
+    "strive",
+    "strove",
+    "striven"
+  ],
+  "swear": [
+    "swear",
+    "swore",
+    "sworn"
+  ],
+  "sweep": [
+    "sweep",
+    "swept",
+    "swept"
+  ],
+  "swell": [
+    "swell",
+    "swelled",
+    "swollen"
+  ],
+  "swim": [
+    "swim",
+    "swam",
+    "swum"
+  ],
+  "swing": [
+    "swing",
+    "swung",
+    "swung"
+  ],
+  "take": [
+    "take",
+    "took",
+    "taken"
+  ],
+  "teach": [
+    "teach",
+    "taught",
+    "taught"
+  ],
+  "tear": [
+    "tear",
+    "tore",
+    "torn"
+  ],
+  "tell": [
+    "tell",
+    "told",
+    "told"
+  ],
+  "think": [
+    "think",
+    "thought",
+    "thought"
+  ],
+  "thrive": [
+    "thrive",
+    "throve",
+    "thriven"
+  ],
+  "throw": [
+    "throw",
+    "threw",
+    "thrown"
+  ],
+  "thrust": [
+    "thrust",
+    "thrust",
+    "thrust"
+  ],
+  "tread": [
+    "tread",
+    "trod",
+    "trodden"
+  ],
+  "undergo": [
+    "undergo",
+    "underwent",
+    "undergone"
+  ],
+  "understand": [
+    "understand",
+    "understood",
+    "understood"
+  ],
+  "undertake": [
+    "undertake",
+    "undertook",
+    "undertaken"
+  ],
+  "undo": [
+    "undo",
+    "undid",
+    "undone"
+  ],
+  "unwind": [
+    "unwind",
+    "unwound",
+    "unwound"
+  ],
+  "uphold": [
+    "uphold",
+    "upheld",
+    "upheld"
+  ],
+  "upset": [
+    "upset",
+    "upset",
+    "upset"
+  ],
+  "wake": [
+    "wake",
+    "woke",
+    "woken"
+  ],
+  "wear": [
+    "wear",
+    "wore",
+    "worn"
+  ],
+  "weave": [
+    "weave",
+    "wove",
+    "woven"
+  ],
+  "wed": [
+    "wed",
+    "wed",
+    "wed"
+  ],
+  "weep": [
+    "weep",
+    "wept",
+    "wept"
+  ],
+  "wet": [
+    "wet",
+    "wet",
+    "wet"
+  ],
+  "win": [
+    "win",
+    "won",
+    "won"
+  ],
+  "wind": [
+    "wind",
+    "wound",
+    "wound"
+  ],
+  "withdraw": [
+    "withdraw",
+    "withdrew",
+    "withdrawn"
+  ],
+  "withhold": [
+    "withhold",
+    "withheld",
+    "withheld"
+  ],
+  "withstand": [
+    "withstand",
+    "withstood",
+    "withstood"
+  ],
+  "wring": [
+    "wring",
+    "wrung",
+    "wrung"
+  ],
+  "write": [
+    "write",
+    "wrote",
+    "written"
+  ]
+}
